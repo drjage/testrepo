@@ -1,0 +1,9 @@
+# Ne jamais publier les médias : ils peuvent montrer des patients.
+sources/*
+logos/*
+musique/*
+voix/*
+exports/*
+studio/public/*
+!*/.gitkeep
+!studio/public/.gitkeep

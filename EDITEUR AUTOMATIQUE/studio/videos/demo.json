@@ -1,0 +1,18 @@
+{
+  "couleur": "#1F5FAE",
+  "nomHopital": "Hôpital de Moudjo",
+  "titre": "Maternité",
+  "sousTitre": "Hôpital de Moudjo",
+  "scenes": [
+    { "texte": "Scène 1 : votre texte ici", "duree": 4 },
+    { "texte": "Scène 2 : vos clips de sources/", "duree": 4 },
+    { "texte": "Scène 3 : votre message clé", "duree": 4 }
+  ],
+  "sousTitres": [
+    { "debut": 3.3, "fin": 6.8, "texte": "Exemple de sous-titre généré par Whisper" },
+    { "debut": 7.3, "fin": 10.8, "texte": "Les sous-titres restent au-dessus des boutons Facebook" },
+    { "debut": 11.3, "fin": 14.8, "texte": "Remplacez ce texte par la transcription" }
+  ],
+  "whatsapp": "[NUMÉRO WHATSAPP]",
+  "appelAction": "Écrivez-nous sur WhatsApp"
+}
