@@ -1,0 +1,4 @@
+# Product photos stay off GitHub; keep them on your computer.
+studio/public/*.jpg
+studio/public/*.jpeg
+studio/public/*.png
